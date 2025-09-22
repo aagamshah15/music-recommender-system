@@ -46,8 +46,3 @@ jupyter lab
 - Build a **hybrid** scorer (weighted CF + CBF)
 - Implement **evaluation** (Precision@K, Recall@K, NDCG)
 - Ship a **Streamlit** demo
-
-## Resume Blurb (Template)
-- Built a music recommender on HetRec 2011 (Last.fm 2k) using user–item implicit feedback.
-- Implemented item–item and user–user collaborative filtering; saved artifacts for MF and hybrid extensions.
-- Achieved top-N recommendations with cosine similarity on sparse CSR matrices; prepared evaluation pipeline for Precision@K/Recall@K.
