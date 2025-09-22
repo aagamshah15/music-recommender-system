@@ -1,0 +1,18 @@
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Environments
+.venv/
+.env/
+
+# Data (large / private)
+hetrec2011-lastfm-2k/
+data/
+artifacts/*.npz
+
+# OS files
+.DS_Store
+Thumbs.db
